@@ -1,0 +1,7 @@
+title: ShelfShare Legal
+description: Privacy Policy and Terms of Service for the ShelfShare Android app
+theme: jekyll-theme-cayman
+permalink: /:title
+
+# Clean trailing-slash-free URLs for /privacy and /terms, so both
+# Play Console and the Android app's Settings rows can link to them.
