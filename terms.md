@@ -1,7 +1,7 @@
 # ShelfShare Terms of Service
 
 **Effective date:** 2026-12-02
-**Last updated:** 2026-12-02
+**Last updated:** 2026-12-08
 **Version:** 1.0 (MVP1)
 
 These terms govern your use of the ShelfShare Android app. By
@@ -12,7 +12,7 @@ don't agree, don't use the app.
 
 ShelfShare is operated by **Jithin Valsarajan**, an individual
 developer based in India ("we", "us"). You can reach us at
-**jithinvalsarajan@gmail.com**.
+**kappaimeencurry@gmail.com**.
 
 ## 2. What ShelfShare does
 
@@ -136,4 +136,4 @@ consumer-protection rule in your jurisdiction provides otherwise.
 ## 14. Contact
 
 Questions about these terms, feature requests, and feedback:
-**jithinvalsarajan@gmail.com**
+**kappaimeencurry@gmail.com**

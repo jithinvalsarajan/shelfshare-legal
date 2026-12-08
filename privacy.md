@@ -1,14 +1,14 @@
 # ShelfShare Privacy Policy
 
 **Effective date:** 2026-12-02
-**Last updated:** 2026-12-02
+**Last updated:** 2026-12-08
 **Version:** 1.0 (MVP1)
 
 ## Who we are
 
 ShelfShare is operated by **Jithin Valsarajan**, an individual developer
 based in India ("we", "us", "the developer"). You can reach us at
-**jithinvalsarajan@gmail.com** for any privacy-related question or
+**kappaimeencurry@gmail.com** for any privacy-related question or
 request.
 
 This policy describes what personal data the ShelfShare Android app
@@ -138,7 +138,7 @@ There are two ways to delete your account:
 1. **In-app (preferred)** — open Settings → "Delete account" →
    confirm. Your shelf, your photos, and your account are removed
    within 30 days of this tap.
-2. **By email** — write to jithinvalsarajan@gmail.com from the
+2. **By email** — write to kappaimeencurry@gmail.com from the
    Google account you signed in with. We will confirm, delete,
    and reply within 30 days.
 
@@ -161,7 +161,7 @@ app.
 ## Contact
 
 Privacy questions, data requests, and complaints:
-**jithinvalsarajan@gmail.com**
+**kappaimeencurry@gmail.com**
 
 If you are not satisfied with our response, you may contact the
 Data Protection Board of India under the DPDP Act 2023.
